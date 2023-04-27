@@ -3,4 +3,8 @@
 * Creation of the project.
 * A minimal FastAPI app has been created, as well as a few diagrams.
 * PostgreSQL has been installed in my machine.
+**26/04/2023**
+* Database configuration with pgAdmin.
+* Connecting to the database from the app (successfully executing get all entities).
+* Started writting the schemas.py file for pydantic validation. Not yet in use.
 
