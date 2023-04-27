@@ -8,4 +8,6 @@
 * Database configuration with pgAdmin.
 * Connecting to the database from the app (successfully executing get all entities).
 * Started writting the schemas.py file for pydantic validation. Not yet in use.
+* I leave the tutorial at 5h07'.
+* Next up could be to execute the get all entities call using routing.
 
