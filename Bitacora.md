@@ -13,5 +13,6 @@
 
 **28/04/2023**
 * I added the functionality to create a new entity by doing an HTTP request.
-* Also I started using routing. I created the _routes_ directory and cleaned up the main.py file.
+* Also I started using routing. I created the _routes_ directory and cleaned up the main.py file. Finally, I added tags for the documentation.
+* Next up could be to implement all CRUD operations for entities.
 
