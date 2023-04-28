@@ -11,3 +11,7 @@
 * I leave the tutorial at 5h07'.
 * Next up could be to execute the get all entities call using routing.
 
+**28/04/2023**
+* I added the functionality to create a new entity by doing an HTTP request.
+* Also I started using routing. I created the _routes_ directory and cleaned up the main.py file.
+
