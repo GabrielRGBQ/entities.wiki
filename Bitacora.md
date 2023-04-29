@@ -16,3 +16,8 @@
 * Also I started using routing. I created the _routes_ directory and cleaned up the main.py file. Finally, I added tags for the documentation.
 * Next up could be to implement all CRUD operations for entities.
 
+**29/04/2023**
+* All the remaining CRUD operations have been implemented for the object Entity.
+* Merge to develop and push. 
+* Create the Users route and the create user operation.
+
