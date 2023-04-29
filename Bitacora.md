@@ -20,4 +20,5 @@
 * All the remaining CRUD operations have been implemented for the object Entity.
 * Merge to develop and push. 
 * Create the Users route and the create user operation.
+* I stop at 6h06' while working in hashing user passwords.
 
