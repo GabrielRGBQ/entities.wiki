@@ -22,3 +22,6 @@
 * Create the Users route and the create user operation.
 * I stop at 6h06' while working in hashing user passwords.
 
+**01/05/2023**
+* Create first version of the login process. Still with a hardcoded fake token. Next up continue with that (7h00')
+
