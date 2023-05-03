@@ -29,4 +29,5 @@
 * Create real access token. 
 * Send login information through form instead of in the body of the request.
 * Protect the first route (post new entity) so that, now, only it is possible to create a new entity when we have a valid token that needs to be sent in the header of the request like so: "Authentication: Bearer [token]".
+* Protect all routes in under /entities and check that the authorization is working for each one of them.
 
