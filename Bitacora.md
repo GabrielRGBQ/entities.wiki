@@ -34,4 +34,5 @@
 * Set login token through a variable in postman.
 * Associate entities to users at their creation.
 * Users can only edit and delete their own entities.
+* Create sqlalchemy relationship so that when an entity objects is retrieved, the user object that owns that entity is embedded as well as a field of the entity in the response.
 
