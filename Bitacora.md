@@ -28,5 +28,5 @@
 **03/05/2023**
 * Create real access token. 
 * Send login information through form instead of in the body of the request.
-* Continue from 7'15".
+* Protect the first route (post new entity) so that, now, only it is possible to create a new entity when we have a valid token that needs to be sent in the header of the request like so: "Bearer <token>"
 
