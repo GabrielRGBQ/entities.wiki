@@ -32,4 +32,6 @@
 * Protect all routes in under /entities and check that the authorization is working for each one of them.
 * Create two environments in Postman: DEV and PROD.
 * Set login token through a variable in postman.
+* Associate entities to users at their creation.
+* Users can only edit and delete their own entities.
 
