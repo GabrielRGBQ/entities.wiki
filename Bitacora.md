@@ -27,5 +27,6 @@
 
 **03/05/2023**
 * Create real access token. 
-* Continue from 7'10".
+* Send login information through form instead of in the body of the request.
+* Continue from 7'13".
 
