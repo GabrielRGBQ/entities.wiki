@@ -25,3 +25,7 @@
 **01/05/2023**
 * Create first version of the login process. Still with a hardcoded fake token. Next up continue with that (7h00')
 
+**01/05/2023**
+* Create real access token. 
+* Continue from 7'10".
+
