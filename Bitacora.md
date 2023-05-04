@@ -39,4 +39,6 @@
 
 **04/05/2023**
 * Store important values in env variables instead of having them hardcoded.
+* Start working with likes (just created a new branch).
+* Continue from 10h21'. I'm not quite sure the handling of the likes is done like that (I mean, the deletion is handled together with the creation in a post request). Maybe I decide to do it differently.
 
