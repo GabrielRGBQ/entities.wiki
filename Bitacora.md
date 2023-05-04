@@ -37,3 +37,6 @@
 * Create sqlalchemy relationship so that when an entity objects is retrieved, the user object that owns that entity is embedded as well as a field of the entity in the response.
 * Continue from the parameters section.
 
+**04/05/2023**
+* Store important values in env variables instead of having them hardcoded.
+
