@@ -45,4 +45,5 @@
 **06/05/2023**
 * Finally, I have decided that I will do it alike in the tutorial just in case it gives me problems in the future.
 * Allow users to add Likes to entities.
+* I am having problems trying to update the get_entities function using the join to display the number of likes. The problem seems to be somehow related to schemas.EntityOut.
 
