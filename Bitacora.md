@@ -42,3 +42,6 @@
 * Start working with likes (just created a new branch).
 * Continue from 10h21'. I'm not quite sure why the handling of the likes is done like that (I mean, the deletion is handled together with the creation in a post request). Maybe I decide to do it differently.
 
+**06/05/2023**
+* Finally, I have decided that I will do it alike in the tutorial just in case it gives me problems in the future.
+
