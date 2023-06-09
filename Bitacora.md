@@ -47,3 +47,6 @@
 * Allow users to add Likes to entities.
 * I am having problems trying to update the get_entities function using the join to display the number of likes. The problem seems to be somehow related to schemas.EntityOut.
 
+**09/06/2023**
+* I might have solved the bug. Now it seems to be working. However, I should go over everything related to the schemas.py file and ensure that I understand how all of it is working, and that it matches the way it is explained in the tutorial.
+
