@@ -51,3 +51,9 @@
 * I might have solved the bug. Now it seems to be working. However, I should go over everything related to the schemas.py file and ensure that I understand how all of it is working, and that it matches the way it is explained in the tutorial.
 * Yes, I have gone through the code and I believe that I solved the issue. It seems to be that Pydantic was requiring me to use CAPS for the first letter of an attribute.
 
+**18/06/2023**
+* I watched the part of the tutorial concerning to Alembic.
+* I finished working with the "likes" branch.
+* I watched the part of the tutorial concerning to CORS.
+* Next time, I should probably implement the Alembic part.
+
