@@ -55,5 +55,5 @@
 * I watched the part of the tutorial concerning to Alembic.
 * I finished working with the "likes" branch.
 * I watched the part of the tutorial concerning to CORS.
-* Next time, I should probably implement the Alembic part.
+* Next time, I should probably implement the Alembic part, also the CORS part, and document in my notes both of them.
 
