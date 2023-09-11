@@ -59,4 +59,5 @@
 
 **11/09/2023**
 * I start working in the Alembic part.
+* I did the basic setup, but I didn't delete the tables in postgress in order to create them again through Alembic revisions. That's pending for the next time, as well as disabling the creation fron SQLAlmchemy.
 
