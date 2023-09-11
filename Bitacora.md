@@ -57,3 +57,6 @@
 * I watched the part of the tutorial concerning to CORS.
 * Next time, I should probably implement the Alembic part, also the CORS part, and document in my notes both of them.
 
+**11/09/2023**
+* I start working in the Alembic part.
+
