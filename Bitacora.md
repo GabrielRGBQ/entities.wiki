@@ -67,3 +67,4 @@
 warning: in the working copy of 'alembic/env.py', LF will be replaced by CRLF the next time Git touches it
 warning: in the working copy of 'alembic/script.py.mako', LF will be replaced by CRLF the next time Git touches it
 warning: in the working copy of 'alembic/versions/d89b63d17cbf_add_entities_likes_and_users_tables.py', LF will be replaced by CRLF the next time Git touches it". Maybe this note will help to troubleshoot something in the future.
+* Included the handling of the CORS policy. There are a few new lines in main.py to do this.
