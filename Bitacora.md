@@ -62,4 +62,4 @@
 * I did the basic setup, but I didn't delete the tables in postgress in order to create them again through Alembic revisions. That's pending for the next time, as well as disabling the creation fron SQLAlmchemy.
 
 **12/09/2023**
-
+* Alembic has been incorporated into the project. Now, we don't create the database tables automatically with SQLAlchemy when running the app if there are differences with what there exists in the database. Instead, we can use Alembic comands to do this. From now on, when we want to change something in the database, we can write in our SQLAlchemy models and create a revision with Alembic. Then just upgrade with Alembic commands.
