@@ -63,3 +63,7 @@
 
 **12/09/2023**
 * Alembic has been incorporated into the project. Now, we don't create the database tables automatically with SQLAlchemy when running the app if there are differences with what there exists in the database. Instead, we can use Alembic comands to do this. From now on, when we want to change something in the database, we can write in our SQLAlchemy models and create a revision with Alembic. Then just upgrade with Alembic commands.
+* While executing `git add` I'm getting the following warning over Alembic files: "warning: in the working copy of 'alembic.ini', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'alembic/env.py', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'alembic/script.py.mako', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'alembic/versions/d89b63d17cbf_add_entities_likes_and_users_tables.py', LF will be replaced by CRLF the next time Git touches it". Maybe this note will help to troubleshoot something in the future.
