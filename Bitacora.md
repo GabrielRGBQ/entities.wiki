@@ -69,3 +69,6 @@ warning: in the working copy of 'alembic/script.py.mako', LF will be replaced by
 warning: in the working copy of 'alembic/versions/d89b63d17cbf_add_entities_likes_and_users_tables.py', LF will be replaced by CRLF the next time Git touches it". Maybe this note will help to troubleshoot something in the future.
 * Included the handling of the CORS policy. There are a few new lines in main.py to do this.
 * Next up in the tutorial is the introduction to git.
+
+**13/09/2023**
+I was trying to deploy the application with Heroku. But that doesn't seem to be possible any more without providing a credit card. However, the tutorial I am following promises to showcase another method of deployment, so I move forward.
