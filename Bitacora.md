@@ -72,3 +72,4 @@ warning: in the working copy of 'alembic/versions/d89b63d17cbf_add_entities_like
 
 **13/09/2023**
 * I was trying to deploy the application with Heroku. But that doesn't seem to be possible any more without providing a credit card. However, the tutorial I am following promises to showcase another method of deployment, so I move forward.
+* I start with the second deployment method which is using Ubuntu. Last thing I did was to establish an ssh connection with my Ubuntu machine running in Virtual Box.
