@@ -71,4 +71,4 @@ warning: in the working copy of 'alembic/versions/d89b63d17cbf_add_entities_like
 * Next up in the tutorial is the introduction to git.
 
 **13/09/2023**
-I was trying to deploy the application with Heroku. But that doesn't seem to be possible any more without providing a credit card. However, the tutorial I am following promises to showcase another method of deployment, so I move forward.
+* I was trying to deploy the application with Heroku. But that doesn't seem to be possible any more without providing a credit card. However, the tutorial I am following promises to showcase another method of deployment, so I move forward.
