@@ -73,3 +73,7 @@ warning: in the working copy of 'alembic/versions/d89b63d17cbf_add_entities_like
 **13/09/2023**
 * I was trying to deploy the application with Heroku. But that doesn't seem to be possible any more without providing a credit card. However, the tutorial I am following promises to showcase another method of deployment, so I move forward.
 * I start with the second deployment method which is using Ubuntu. Last thing I did was to establish an ssh connection with my Ubuntu machine running in Virtual Box.
+
+**14/09/2023**
+* Installation of viertualenv and postgress in Ubuntu. In order to login in postgres, we can use sudo -u postgres psql. I change the password for postgres to Pucela.23.
+* Later on, we'll need to connect to postgres database not from local host, this is, from our ubuntu machine (or a ssh connection to our ubuntu machine), but directly from our Windows machine. To do that we need to modify a file in /etc/postgresql/14/main. So in postgres.conf we add the line listen_address = "*". This is not a good security practice but I believe that is convinient for us now.
