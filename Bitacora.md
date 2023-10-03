@@ -88,3 +88,4 @@ warning: in the working copy of 'alembic/versions/d89b63d17cbf_add_entities_like
 * If we just try to execute the app as it is now, we will find errors due to env variables missing. We solve it creating a .env file in our home directory that gives values to those variables.
 * In the server I just created in pgAdmin, I create a new database called fastapi. At this point it is advisable to modify the values of .env variables to differenciate them from those in development. 
 * Also, at this point, we don't have any tables in our database. So we use alembic for that. With the virtual environment active, we go to src and execute `alembic upgrade head`.
+* Now, from the src directory I launch the app without any issues. I stop the tutorial at 12:46:34.
