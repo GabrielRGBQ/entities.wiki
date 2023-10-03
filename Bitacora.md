@@ -81,3 +81,6 @@ warning: in the working copy of 'alembic/versions/d89b63d17cbf_add_entities_like
 
 **03/10/2023**
 * In the tutorial, the guy manages the production database created in Ubuntu from pgAdmin in Windows. I'm not being able to do so, so I will try to install pgAdmin in Ubuntu and manage the production database from there.
+* I installed pgAdmin and created a new server called fatapi-prod. It comes with the one database that is present by default, postgres. At this point I'm not sure whether all of this is going to work, but I continue with the tutorial by creating in my home directory a new directory, called app, for the application.
+* I create a virtual environment inside the app directory by executing `virtualenv venv`. In order to activate I execute `source venv/bin/activate`. 
+* Inside the app directory, I create a new src directory where I am going to copy the code from github by using `git clone` command.
