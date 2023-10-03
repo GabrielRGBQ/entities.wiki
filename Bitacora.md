@@ -80,4 +80,4 @@ warning: in the working copy of 'alembic/versions/d89b63d17cbf_add_entities_like
 * Now, we will try to connect to postgres in Ubuntu from pgadmin in Windows. I don't think I'm being able to do so. I believe that I am connecting to my database in Windows instead the one in Ubuntu due to the port 5432. Check that later. I can also try to reset the peer authentication. If too much time is spent on this, just skip the deployment section and continue the tutorial.
 
 **03/10/2023**
-In the tutorial, the guy manages the production database created in Ubuntu from pgAdmin in Windows. I'm not being able to do so, so I will try to install pgAdmin in Ubuntu and manage the production database from there.
+* In the tutorial, the guy manages the production database created in Ubuntu from pgAdmin in Windows. I'm not being able to do so, so I will try to install pgAdmin in Ubuntu and manage the production database from there.
