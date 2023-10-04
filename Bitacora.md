@@ -93,4 +93,5 @@ warning: in the working copy of 'alembic/versions/d89b63d17cbf_add_entities_like
 **04/10/2023**
 * I change the network adapter settings of the VM from NAT to bridged so that I can make calls to the app from the host machine. It works fine.
 * I create a service under /etc/systemd/system called api.service in order to run the application in the background.
-* By running the command `sudo systemctl enable api`, we set the service to automatically start on reboot.
+* By running the command `sudo systemctl enable api`, we set the service to automatically start on reboot. At this point, all of this is working fine.
+* I install NGINX and try to run it, but I get an error. I execute `sudo /etc/init.d/apache2 stop` because this service was preventing nginx from working. Now it works fine. However, apache keeps showing app when I access the machine's ip from the browser. I believe I should take a series of actions to replace it with nginx. I will skip it by now because I'm afraid of introducing errors. So I will not be using it.
