@@ -1,4 +1,6 @@
 # Notes
+
+### About starting the application
 In order to run the app, execute the following command in the project folder: `uvicorn app.main:app --reload`. In order for the app to listen calls from every address, add the following option to the previous command: `uvicorn --host 0.0.0.0 app.main:app --reload`. We use the following command in our production environment to execute the app in multiple processes: `gunicorn -w 4 -k uvicorn.workers.UvicornWorker app.main:app --bind 0.0.0.0:8000`.
 
 ### Some clarification about the _postgres_ password
