@@ -89,3 +89,8 @@ warning: in the working copy of 'alembic/versions/d89b63d17cbf_add_entities_like
 * In the server I just created in pgAdmin, I create a new database called fastapi. At this point it is advisable to modify the values of .env variables to differenciate them from those in development. 
 * Also, at this point, we don't have any tables in our database. So we use alembic for that. With the virtual environment active, we go to src and execute `alembic upgrade head`.
 * Now, from the src directory I launch the app without any issues. I stop the tutorial at 12:46:34.
+
+**04/10/2023**
+* I change the network adapter settings of the VM from NAT to bridged so that I can make calls to the app from the host machine. It works fine.
+* I create a service under /etc/systemd/system called api.service in order to run the application in the background.
+* By running the command `sudo systemctl enable api`, we set the service to automatically start on reboot.
