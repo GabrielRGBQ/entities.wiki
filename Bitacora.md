@@ -100,3 +100,7 @@ warning: in the working copy of 'alembic/versions/d89b63d17cbf_add_entities_like
 **05/10/2023**
 * Instead of Docker, I will continue with testing and leave Docker for later.
 * I just created the first sample test. Continue from 14:30:08.
+
+**06/10/2023**
+* I just started creating real tests. We encounter the problem of using our development database for the testing.
+* I stop for today at 15:36 just after I managed to pass the first test using the testing database.
