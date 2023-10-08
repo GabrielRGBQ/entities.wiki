@@ -104,3 +104,7 @@ warning: in the working copy of 'alembic/versions/d89b63d17cbf_add_entities_like
 **06/10/2023**
 * I just started creating real tests. We encounter the problem of using our development database for the testing.
 * I stop for today at 15:36 just after I managed to pass the first test using the testing database.
+
+**08/10/2023**
+* I start implementing fixtures. I start by wirting a fixture function that creates the database tables and then deletes it for each test that uses that fixture.
+* A fixture that depends on another fixture has been successfully implemented.
