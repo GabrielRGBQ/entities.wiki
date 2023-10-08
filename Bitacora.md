@@ -108,3 +108,5 @@ warning: in the working copy of 'alembic/versions/d89b63d17cbf_add_entities_like
 **08/10/2023**
 * I start implementing fixtures. I start by wirting a fixture function that creates the database tables and then deletes it for each test that uses that fixture.
 * A fixture that depends on another fixture has been successfully implemented.
+* We move everything which is related to the database to a different file in order to declutter our file for testing user related stuff.
+* I stop at 15:53.
