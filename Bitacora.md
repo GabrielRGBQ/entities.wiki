@@ -110,3 +110,6 @@ warning: in the working copy of 'alembic/versions/d89b63d17cbf_add_entities_like
 * A fixture that depends on another fixture has been successfully implemented.
 * We move everything which is related to the database to a different file in order to declutter our file for testing user related stuff.
 * I stop at 15:53.
+
+**09/10/2023**
+* Just changed the scope of a fixture following the tutorial, so that I does not execute before each single function test.
