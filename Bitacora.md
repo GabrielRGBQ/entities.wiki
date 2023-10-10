@@ -114,4 +114,6 @@ warning: in the working copy of 'alembic/versions/d89b63d17cbf_add_entities_like
 **09/10/2023**
 * Just changed the scope of a fixture following the tutorial, so that I does not execute before each single function test.
 * Created first test for login.
-* Continue from 16:18.
+
+**10/10/2023**
+* Configure conftest.py.
