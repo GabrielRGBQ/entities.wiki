@@ -120,3 +120,4 @@ warning: in the working copy of 'alembic/versions/d89b63d17cbf_add_entities_like
 
 **11/10/2023**
 * Just finished writting all the tests for Entities.
+* Finished testing for Likes.
