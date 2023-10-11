@@ -117,3 +117,6 @@ warning: in the working copy of 'alembic/versions/d89b63d17cbf_add_entities_like
 
 **10/10/2023**
 * Configure conftest.py.
+
+**11/10/2023**
+* Just finished writting all the tests for Entities.
