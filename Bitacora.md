@@ -125,3 +125,4 @@ warning: in the working copy of 'alembic/versions/d89b63d17cbf_add_entities_like
 
 **12/10/2023**
 * Continued adding functionality to our github actions for the CI/CD pipeline. I created environmental variables using github secrets so that we do not have to hardcode them.
+* Also, I included in the .yaml file the creation of the database and the execution of the tests. For some reason, the execution of the tests is failing. It seems to fail to connect to the testing database that we have supposedly created. It says that it does not exist, so in the first fixture before the first test it produces an error.
