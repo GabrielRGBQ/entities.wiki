@@ -123,5 +123,5 @@ warning: in the working copy of 'alembic/versions/d89b63d17cbf_add_entities_like
 * Finished testing for Likes.
 * I just managed to successfully run the first github action. Continue the tutorial from 17:57.
 
-**11/10/2023**
+**12/10/2023**
 * Continued adding functionality to our github actions for the CI/CD pipeline. I created environmental variables using github secrets so that we do not have to hardcode them.
